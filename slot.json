@@ -1,0 +1,20 @@
+{
+  "id": "baize-graph-rag",
+  "version": "0.2.0",
+  "type": "process",
+  "entry": {
+    "process": "./src/index.ts"
+  },
+  "capabilities": [
+    "graph.entity.search",
+    "graph.relation.query",
+    "graph.entity.link"
+  ],
+  "subscribes": [
+    "chat.message.created",
+    "memory.episode.committed"
+  ],
+  "healthDegradedMs": 30000,
+  "healthUnhealthyMs": 60000,
+  "allowBreakingVersion": false
+}
